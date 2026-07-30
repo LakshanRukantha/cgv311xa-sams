@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<subject>
+    <code>CS402.3</code>
+    <name>Computer Graphics and Visualization</name>
+    <students>
+        <student index="10000409" title="Ms" name="M S Dilshanika Perera" />
+        <student index="10009301" title="Mr" name="C W M A Shehan Abeyrathne" />
+        <student index="10009302" title="Mr" name="B A K M Chithrananda" />
+        <student index="10009303" title="Ms" name="W Shashini Minosha De Silva" />
+        <student index="10009304" title="Mr" name="K L Udara Maduranga Liyanage" />
+        <student index="10009306" title="Mr" name="Hansa Anuradha Wickramanayake" />
+    </students>
+</subject>
