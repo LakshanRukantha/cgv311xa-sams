@@ -3,6 +3,8 @@ env/
 __pycache__/
 *.pyc
 data/attendance.db
+output/
+test_run/
 .idea/
 .vscode/
 *.egg-info/
